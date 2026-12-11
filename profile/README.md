@@ -1,1 +1,1 @@
-Welcome to our organisation!
+Welcome from our organisation!
